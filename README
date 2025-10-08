@@ -1,0 +1,122 @@
+# 📚 PHP Books Manager
+
+Welcome to **PHP Books Manager** — a lightweight, object-oriented PHP application designed to manage book records with clarity and simplicity. This project demonstrates clean architecture, modular code, and full CRUD functionality using a MySQL database.
+
+---
+
+## 🧠 Overview
+
+This project is built with a focus on:
+
+- 🧱 **Object-Oriented Programming (OOP)**  
+  Classes and methods are used to encapsulate logic and promote reusability.
+
+- 🗃️ **MySQL Database Integration**  
+  All book records are stored and managed in a relational database.
+
+- 🛠️ **CRUD Operations**  
+  - **Create**: Add new books  
+  - **Read**: View all books  
+  - **Update**: Modify existing book details  
+  - **Delete**: Remove books from the database
+
+- ✅ **Basic Validation**  
+  Input fields are validated to ensure data integrity and prevent empty submissions.
+
+---
+
+## 📦 File Structure
+
+```plaintext
+PHP_BOOKS/
+├── add_book.php          # Create operation
+├── view_data.php         # Read operation
+├── update_book.php       # Update operation
+├── delete_book.php       # Delete operation
+├── DB_connection.php     # Database connection logic
+├── index.php             # Entry point
+├── styling.css           # UI styling
+
+
+---
+
+## 🧰 Requirements
+
+Before cloning and running this project, make sure you have the following installed:
+
+| Tool         | Purpose                                 |
+|--------------|------------------------------------------|
+| PHP (>= 7.x) | To run the application                   |
+| MySQL        | To store and manage book records         |
+| Apache/Nginx | Web server to serve PHP files            |
+| Web Browser  | To interact with the UI                  |
+| Code Editor  | (Optional) For customization and editing |
+
+## 🚀 Getting Started
+
+### 🔄 Clone the Repository
+
+```bash
+git clone 
+cd php-books-manager
+
+##🗃️ Set Up the Database
+
+Open phpMyAdmin or your preferred MySQL client.
+
+Create a new database (e.g., books_db).
+
+Import the following SQL schema:
+
+CREATE TABLE books (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  title VARCHAR(255) NOT NULL,
+  author VARCHAR(255) NOT NULL,
+  year INT NOT NULL,
+  genre VARCHAR(100),
+  description TEXT
+);
+
+Update DB_connection.php with your database credentials:
+
+php
+$host = 'localhost';
+$dbname = 'books_db';
+$username = 'root';
+$password = '';
+Code
+
+---
+
+
+## 🖥️ Usage
+
+Once your server is running and the database is connected:
+
+- Open `index.php` in your browser via `localhost` or your server.
+- Use the interface to:
+  - ➕ Add new books
+  - 👁️ View all books
+  - ✏️ Edit book details
+  - 🗑️ Delete books
+
+Each operation is handled by its own dedicated file for clarity and modularity.
+🧪 Validation
+markdown
+
+## 🧪 Validation
+
+Each form includes basic validation to ensure:
+
+- Required fields are not left empty
+- Data types are appropriate (e.g., year is numeric)
+- Feedback is provided for invalid submissions
+
+## 🎯 Goals
+
+This project is ideal for:
+
+- Beginners learning PHP and MySQL
+- Practicing object-oriented design
+- Understanding CRUD operations in a real-world context
+- Building a foundation for larger inventory or catalog systems
