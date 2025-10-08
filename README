@@ -24,9 +24,7 @@ This project is built with a focus on:
   Input fields are validated to ensure data integrity and prevent empty submissions.
 
 ---
-
 ## 📦 File Structure
-
 ```plaintext
 PHP_BOOKS/
 ├── add_book.php          # Create operation
@@ -36,8 +34,6 @@ PHP_BOOKS/
 ├── DB_connection.php     # Database connection logic
 ├── index.php             # Entry point
 ├── styling.css           # UI styling
-
-
 ---
 
 ## 🧰 Requirements
@@ -55,27 +51,13 @@ Before cloning and running this project, make sure you have the following instal
 ## 🚀 Getting Started
 
 ### 🔄 Clone the Repository
-
 ```bash
 git clone 
 cd php-books-manager
 
 ##🗃️ Set Up the Database
-
 Open phpMyAdmin or your preferred MySQL client.
-
 Create a new database (e.g., books_db).
-
-Import the following SQL schema:
-
-CREATE TABLE books (
-  id INT AUTO_INCREMENT PRIMARY KEY,
-  title VARCHAR(255) NOT NULL,
-  author VARCHAR(255) NOT NULL,
-  year INT NOT NULL,
-  genre VARCHAR(100),
-  description TEXT
-);
 
 Update DB_connection.php with your database credentials:
 
@@ -88,29 +70,6 @@ Code
 
 ---
 
-
-## 🖥️ Usage
-
-Once your server is running and the database is connected:
-
-- Open `index.php` in your browser via `localhost` or your server.
-- Use the interface to:
-  - ➕ Add new books
-  - 👁️ View all books
-  - ✏️ Edit book details
-  - 🗑️ Delete books
-
-Each operation is handled by its own dedicated file for clarity and modularity.
-🧪 Validation
-markdown
-
-## 🧪 Validation
-
-Each form includes basic validation to ensure:
-
-- Required fields are not left empty
-- Data types are appropriate (e.g., year is numeric)
-- Feedback is provided for invalid submissions
 
 ## 🎯 Goals
 
